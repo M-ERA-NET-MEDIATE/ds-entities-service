@@ -7,7 +7,7 @@
 --index-url https://gitlab.sintef.no/api/v4/projects/17883/packages/pypi/simple
 
 annotated-doc==0.0.7
-annotated-types==0.8.0
+annotated-types==0.9.0
 anyio==4.16.0
 cffi==2.1.1
 click==8.5.1
@@ -15,11 +15,11 @@ cryptography==51.0.1
 dataspaces-auth[fastapi]==0.5.0
 dataspaces-utils[common-fastapi,fastapi]==0.5.0
 dnspython==2.9.2
-fastapi==0.168.3
+fastapi==0.169.1
 gunicorn==27.0.1
 h11==0.16.0
-httpcore2==2.18.1
-httpx2==2.18.1
+httpcore2==2.18.3
+httpx2==2.18.3
 idna==3.22
 opentelemetry-api==1.46.2
 pycparser==3.12
@@ -28,7 +28,7 @@ pydantic-core==2.50.5
 pydantic-settings==2.16.4
 pyjwt[crypto]==2.15.1
 pymongo==4.20.3
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 pyyaml==6.0.5
 soft7==0.6.0
 starlette==1.11.2
